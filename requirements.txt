@@ -1,0 +1,4 @@
+# ClipNote 依赖
+pyperclip>=1.8.2          # 剪贴板读写
+pystray>=0.19.0           # 系统托盘
+Pillow>=9.0.0             # 图标生成（pystray 需要）
